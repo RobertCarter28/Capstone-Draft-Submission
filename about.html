@@ -4,170 +4,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn about Robert Carter, his gaming interests, skills, and contact information.">
-  <title>About & Contact | Robert Carter</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/script.js" defer></script>
+  <meta name="description" content="Learn more about Robert Carter and his gaming community projects.">
+  <title>About Me | Robert Carter</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-
   <header class="site-header">
     <nav class="navbar" aria-label="Main navigation">
-      <a class="logo" href="index.html">Robert Carter<span>.</span></a>
-
-      <button class="menu-toggle"
-        type="button"
-        aria-label="Open navigation menu"
-        aria-expanded="false"
-        aria-controls="nav-links">
-        <span aria-hidden="true">&#9776;</span>
+      <a class="logo" href="index.html">Robert Carter</a>
+      <button class="menu-toggle" aria-label="Toggle navigation"
+        aria-expanded="false" aria-controls="nav-links">
+        ☰
       </button>
-
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="about.html" aria-current="page">About / Contact</a></li>
+        <li><a href="about.html">About Me</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="main">
+  <main>
     <section class="page-heading">
       <p class="eyebrow">GET TO KNOW ME</p>
       <h1>About Robert Carter</h1>
-      <p>
-        Creativity, gaming, organization, and building
-        better online communities.
-      </p>
+      <p>Creativity, organization, and gaming communities.</p>
     </section>
 
     <section class="section about-section">
       <div class="about-text">
-        <p class="eyebrow">MY STORY</p>
         <h2>Who I Am</h2>
-
         <p>
-          My name is Robert Carter. I enjoy creating and helping
-          build gaming communities. My main interests include
-          setting up Discord servers and designing advertisements
-          for online sports gaming leagues.
+          My name is Robert Carter. I enjoy creating and helping build
+          gaming communities. My main interests include setting up Discord
+          servers and designing advertisements for online sports leagues.
         </p>
-
         <p>
-          I work with communities centered around Madden,
-          College Football, and NBA 2K. I enjoy bringing ideas
-          together and helping leagues create an organized
-          and exciting environment for their members.
+          I work with communities centered around Madden, College Football,
+          and NBA 2K. I enjoy bringing ideas together and helping leagues
+          create an organized and exciting environment for their members.
         </p>
 
         <h2>My Skills</h2>
-
         <ul class="skills-list">
           <li>Discord server organization</li>
           <li>Channel and role setup</li>
           <li>Gaming league advertisements</li>
           <li>Creative design and presentation</li>
           <li>Online community building</li>
-          <li>HTML and CSS fundamentals</li>
-          <li>JavaScript fundamentals</li>
-          <li>Responsive website development</li>
         </ul>
 
         <h2>My Goals</h2>
-
         <p>
-          My goal is to continue improving my creative and
-          technical skills, work on more projects, and help
-          gaming communities grow. I also want to develop
-          websites that are accessible, organized, and
-          enjoyable to use.
+          My goal is to continue improving my creative and technical skills,
+          work on more projects, and help gaming communities grow.
+          I also want to build a portfolio that showcases my work and
+          what I can offer.
         </p>
       </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="section-heading">
-        <p class="eyebrow">GET IN TOUCH</p>
-        <h2>Contact Me</h2>
-        <p>
-          Have a question or want to discuss a gaming project?
-          Fill out the form below.
-        </p>
-      </div>
-
-      <form id="contact-form" class="contact-form" novalidate>
-
-        <div class="form-group">
-          <label for="name">Full Name</label>
-          <input
-            type="text"
-            id="name"
-            name="name"
-            autocomplete="name"
-            required
-            minlength="2"
-            aria-describedby="name-error">
-          <small class="error-message" id="name-error"></small>
-        </div>
-
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            autocomplete="email"
-            required
-            aria-describedby="email-error">
-          <small class="error-message" id="email-error"></small>
-        </div>
-
-        <div class="form-group">
-          <label for="subject">Subject</label>
-          <input
-            type="text"
-            id="subject"
-            name="subject"
-            required
-            minlength="3"
-            aria-describedby="subject-error">
-          <small class="error-message" id="subject-error"></small>
-        </div>
-
-        <div class="form-group">
-          <label for="message">Your Message</label>
-          <textarea
-            id="message"
-            name="message"
-            rows="6"
-            required
-            minlength="10"
-            aria-describedby="message-error"></textarea>
-          <small class="error-message" id="message-error"></small>
-        </div>
-
-        <button type="submit" class="button">
-          Validate Message
-        </button>
-
-        <p id="form-status" class="form-status"
-          aria-live="polite" tabindex="-1"></p>
-      </form>
-
-      <p class="form-note">
-        This demonstration validates your message in the browser.
-        It does not send or store messages. A form service or
-        backend is needed to receive submissions.
-      </p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>&copy; <span class="current-year">2026</span> Robert Carter.
-      All rights reserved.</p>
-    <a href="index.html">Back Home</a>
+  <footer>
+    <p>&copy; <span id="year"></span> Robert Carter. All rights reserved.</p>
   </footer>
 </body>
 </html>
