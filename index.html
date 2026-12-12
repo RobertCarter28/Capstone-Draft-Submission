@@ -4,79 +4,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Robert Carter creates Discord servers and promotional league ads for Madden, College Football, and NBA 2K gaming leagues.">
-  <title>Robert Carter | Gaming Community Creator</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <meta name="description" content="Robert Carter's personal portfolio featuring Discord community building and gaming league design.">
+  <meta name="theme-color" content="#101827">
+  <title>Home | Robert Carter Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
 </head>
+
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
   <header class="site-header">
     <nav class="navbar" aria-label="Main navigation">
-      <a class="logo" href="index.html">Robert Carter</a>
-      <button class="menu-toggle" aria-label="Toggle navigation"
-        aria-expanded="false" aria-controls="nav-links">
-        ☰
+      <a class="logo" href="index.html">Robert Carter<span>.</span></a>
+
+      <button class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links">
+        <span aria-hidden="true">&#9776;</span>
       </button>
+
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Me</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About / Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="hero-content">
         <p class="eyebrow">GAMING COMMUNITY CREATOR</p>
+
         <h1>Building Better Gaming Communities.</h1>
-        <p>
-          I'm Robert Carter. I create organized Discord servers and
-          eye-catching league advertisements for Madden, College Football,
-          and NBA 2K leagues.
+
+        <p class="hero-description">
+          Hello, I'm Robert Carter. I enjoy creating organized
+          Discord servers, designing gaming league advertisements,
+          and helping online gaming communities build their identity.
         </p>
-        <a class="button" href="about.html">Learn More About Me</a>
+
+        <div class="hero-buttons">
+          <a class="button" href="projects.html">Explore My Projects</a>
+          <a class="button button-outline" href="about.html">Contact Me</a>
+        </div>
       </div>
     </section>
 
     <section class="section">
-      <h2>What I Do</h2>
-      <p class="section-intro">
-        I help gaming leagues build their identity, stay organized,
-        and attract new members.
-      </p>
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I DO</p>
+        <h2>My Creative Interests</h2>
+        <p>
+          I enjoy combining creativity, organization, and gaming
+          to help online communities grow.
+        </p>
+      </div>
 
       <div class="cards">
         <article class="card">
-          <div class="card-icon">💬</div>
+          <div class="card-icon" aria-hidden="true">&#128172;</div>
           <h3>Discord Server Creation</h3>
           <p>
-            I create Discord servers with organized channels, roles,
-            categories, and layouts that make communities easier to manage.
+            Organizing Discord servers with channels, roles,
+            categories, and layouts that make communities easier
+            to navigate and manage.
           </p>
         </article>
 
         <article class="card">
-          <div class="card-icon">🎨</div>
-          <h3>League Advertisements</h3>
+          <div class="card-icon" aria-hidden="true">&#127912;</div>
+          <h3>Gaming Advertisements</h3>
           <p>
-            I design promotional advertisements that help gaming leagues
-            stand out and bring in new players.
+            Creating promotional concepts for online gaming
+            leagues that help attract attention and communicate
+            league information.
           </p>
         </article>
 
         <article class="card">
-          <div class="card-icon">🏆</div>
-          <h3>League Communities</h3>
+          <div class="card-icon" aria-hidden="true">&#127942;</div>
+          <h3>Gaming Communities</h3>
           <p>
-            I support Madden, College Football, and NBA 2K leagues by
-            helping create a professional community experience.
+            Supporting communities centered around Madden,
+            College Football, and NBA 2K through organization
+            and creative ideas.
           </p>
         </article>
       </div>
     </section>
 
     <section class="section featured">
-      <h2>Games I Work With</h2>
+      <div class="section-heading">
+        <p class="eyebrow">MY INTERESTS</p>
+        <h2>Games I Work With</h2>
+      </div>
+
       <div class="game-list">
         <span>Madden</span>
         <span>College Football</span>
@@ -84,18 +110,23 @@
       </div>
     </section>
 
-    <section class="contact">
-      <h2>Let's Build Something</h2>
+    <section class="contact-banner">
+      <h2>Let's Build Something Great</h2>
       <p>
-        Interested in building a gaming community or promoting a league?
-        I'd love to help.
+        Interested in gaming communities, Discord organization,
+        or creative projects? Explore my work and learn more about me.
       </p>
-      <a class="button button-light" href="about.html">Get to Know Me</a>
+      <a class="button button-light" href="about.html">
+        Get In Touch
+      </a>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; <span id="year"></span> Robert Carter. All rights reserved.</p>
+  <footer class="site-footer">
+    <p>&copy; <span class="current-year">2026</span> Robert Carter.
+      All rights reserved.</p>
+      <a href="projects.html">View My Work</a>
   </footer>
 </body>
 </html>
+
