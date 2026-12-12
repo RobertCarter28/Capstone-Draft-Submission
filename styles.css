@@ -891,6 +891,133 @@ p {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+
+     
+/* Responsive CSS Styling */
+
+/* Global responsive settings */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive containers */
+.container {
+    width: min(90%, 1200px);
+    margin: 0 auto;
+}
+
+/* Tablet screens */
+@media screen and (max-width: 900px) {
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .services,
+    .projects,
+    .games {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 600px) {
+    .container {
+        width: 94%;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 45px 15px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(2rem, 9vw, 2.8rem);
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .services,
+    .projects,
+    .games {
+        grid-template-columns: 1fr;
+    }
+
+    .card,
+    .project-card {
+        width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form button {
+        width: 100%;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+    }
+}
+
+/* Keyboard accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #38bdf8;
+    outline-offset: 3px;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
   }
 }
 
